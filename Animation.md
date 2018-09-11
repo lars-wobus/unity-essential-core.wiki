@@ -6,6 +6,11 @@
 * synchronization
 * adaptability to different objects
 
+## Messaging
+* Events to trigger start, stop, etc. can be triggered from any gameobject, but having multiple triggers for the same event makes debugging much more difficult
+* Events triggered during the animations is bad, because changing the animation time manually means skipping event triggers, introducing inconsistent states. Using time spans for mutable values is more reliable.
+* State machines can improve handling complex animations. But simultaneously they can also make complex animations even more difficult. States should only control start, stop, pause, continue and the execution of synced animations. Statemachines to control transitions between synced animations can grow rapidly. Custom scripts to sync animations will help to reduce the amount of possible states within Statemachines.
+
 ## Playable vs Animation System
 ```diff
 + Playable can be used for animation, audio, scripting
