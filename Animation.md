@@ -1,5 +1,11 @@
 # Animation
 
+## Most important aspects of animations
+* triggers for start, stop, pause, continue
+* length of animation or group of animations
+* synchronization
+* adaptability to different objects
+
 ## Playable vs Animation System
 ```diff
 + Playable can be used for animation, audio, scripting
